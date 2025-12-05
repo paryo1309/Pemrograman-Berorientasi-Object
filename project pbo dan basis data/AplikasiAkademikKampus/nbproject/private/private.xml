@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/AbsensiGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/JadwalGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/DosenGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/KelasGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/MahasiswaAmbilMatkulGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/MahasiswaGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/MataKuliahGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/NilaiGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/ProdiGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/SemesterGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/View/SemesterMatkulGUIFrame.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/AbsensiDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/DosenDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/JadwalDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/KelasDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/MahasiswaAmbilMatkulDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/MahasiswaDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/MataKuliahDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/NilaiDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/ProdiDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/DAO/SemesterMatkulDAO.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/Absensi.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/Dosen.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/Jadwal.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/Mahasiswa.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/MahasiswaAmbilMatkul.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/MataKuliah.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/Nilai.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/Prodi.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/Semester.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/SemesterMatkul.java</file>
+            <file>file:/E:/HP/Downloads/AplikasiAkademikKampus/src/Kampus/model/kelas.java</file>
+        </group>
+    </open-files>
+</project-private>
